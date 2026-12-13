@@ -4,7 +4,7 @@
 **Mata Kuliah:** Praktik Basis Data (`RPL24108`) — Pertemuan 15  
 **Kelompok:** SDG 3 Kelompok 4 (Kelas TRPL 1B)  
 **Anggota:**
-1. Alexsandria C.A (`264311034`)
+1. Alexsandria Cahaya Adzani (`264311034`)
 2. Glendy Devanno Ardiansyah Putra (`264311043`)
 3. Restu Prayuga (`264311056`)
 
