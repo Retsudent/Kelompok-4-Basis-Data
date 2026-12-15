@@ -86,10 +86,3 @@ CREATE INDEX idx_laporan_lokasi ON laporan_keluhan(lokasi);
 
 -- Pengujian setelah membuat index
 EXPLAIN SELECT * FROM laporan_keluhan WHERE lokasi = 'Gedung Kuliah Terpadu Lantai 2';
-```[cite: 1]
-
-### Catatan Penyesuaian
-* Pada dump asli `sistem_sehatku_new.sql`, relasi `fk_laporan_pengguna` dibuat tanpa `ON DELETE` eksplisit (default `RESTRICT` di MySQL/InnoDB), dan baris `id_laporan = 269` sudah ada di tabel `laporan_keluhan` sehingga cocok dipakai sebagai contoh `DELETE`[cite: 1].
-* Pada tabel `laporan_keluhan` sudah terdapat beberapa indeks bawaan seperti `idx_status_laporan` dan `idx_id_pengguna`, sehingga pengujian `CREATE INDEX` di atas menggunakan kolom `lokasi` yang belum terindeks[cite: 1].
-
-Apakah ada bagian skrip lain (misalnya `JOIN` antar tabel `verifikasi_laporan` atau `riwayat_status_laporan`) yang juga ingin dibuatkan versinya?
