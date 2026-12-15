@@ -148,10 +148,3 @@ INSERT INTO verifikasi_laporan (id_verifikasi, id_laporan, id_admin, tanggal_ver
 (543328, 5, 4, '2026-11-04 15:52:00', 'disetujui', 'Laporan selokan tersumbat valid, tim sanitasi lingkungan dijadwalkan melakukan pengerukan lumpur got'),
 (543329, 6, 4, '2026-11-04 15:54:00', 'disetujui', 'Laporan fasilitas kebersihan diverifikasi, logistik sabun cair dan tisu telah disetujui untuk di-refill'),
 (543585, 269, 4, '2026-12-07 21:55:28', 'disetujui', 'Laporan kran wastafel bocor valid, diteruskan ke teknisi');
-```[cite: 1]
-
-### Catatan Penyesuaian
-* Tabel `evaluasi_kesehatan`, `konten_edukasi`, `notifikasi`, dan `tindak_lanjut` pada file asli tidak memiliki baris data (`INSERT`), sehingga bagian DDL-nya tetap disertakan[cite: 1].
-* Pada `laporan_keluhan`, `riwayat_status_laporan`, dan `verifikasi_laporan`, baris data di atas menampilkan contoh baris awal dan baris terakhir (ID `269`, `514`, `543585`); seluruh baris data lainnya ada pada file `sistem_sehatku_new.sql`[cite: 1].
-
-Apakah Anda ingin saya sertakan **seluruh** baris `INSERT` (semua 194 baris `laporan_keluhan`, `riwayat_status_laporan`, dan `verifikasi_laporan`) tanpa dipotong?
