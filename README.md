@@ -1,4 +1,4 @@
-# Praktikum Basis Data — Modul 15
+# Praktikum Basis Data
 ## Proyek Perancangan Basis Data: Sistem Informasi SehatKu
 
 **Mata Kuliah:** Praktik Basis Data (`RPL24108`) — Pertemuan 15  
