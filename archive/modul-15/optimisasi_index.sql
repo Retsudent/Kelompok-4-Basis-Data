@@ -20,10 +20,3 @@ ON verifikasi_laporan (id_admin, hasil_verifikasi, tanggal_verifikasi);
 -- 4. Indeks komposit untuk daftar notifikasi pengguna berdasarkan status baca dan waktu
 CREATE INDEX idx_notifikasi_pengguna_baca_tgl 
 ON notifikasi (id_pengguna, status_baca, tanggal_dibuat);
-```[cite: 1]
-
-### Catatan Penyesuaian
-* Tabel pada `sistem_sehatku_new.sql` tidak memiliki kolom seperti `kecamatan`, `ulasan_lokasi`, atau `tarif_lokasi`, sehingga indeks di atas dibuat berdasarkan kolom nyata dari tabel `laporan_keluhan`, `riwayat_status_laporan`, `verifikasi_laporan`, dan `notifikasi`[cite: 1].
-* Jika Anda menjalankan skrip ini di atas *dump* `sistem_sehatku_new.sql` yang sudah memiliki beberapa indeks bawaan, pastikan nama indeks tidak bentrok dengan indeks yang sudah ada pada file tersebut[cite: 1].
-
-Apakah Anda juga membutuhkan perintah `EXPLAIN` atau `SHOW INDEX` untuk membuktikan efek indeks-indeks di atas pada *query* di `sistem_sehatku`?
