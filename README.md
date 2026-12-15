@@ -60,7 +60,7 @@ Kelompok-4-Basis-Data/
 │   └── screenshots/                           # Tangkapan layar bukti migrasi & CRUD (Create, Read, Update, Delete)
 ├── docs/
 │   ├── lembar_kerja_modul_15.md               # Lembar Kerja Praktikum Modul 15 & jawaban Pre/Post-Test
-│   └── TEMPLATE_LAPORAN_MODUL_15.docx         # Template Laporan & Lembar Kerja Resmi Modul 15
+│   └── LAPORAN_MODUL_15_KELOMPOK_4.docx       # Laporan & Lembar Kerja Resmi Modul 15 (berbasis crud_key_value_data_asli.py)
 └── archive/                                   # Arsip rapi modul-modul sebelumnya (Modul 10–13)
 ```
 
