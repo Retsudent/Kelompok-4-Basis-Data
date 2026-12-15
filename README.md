@@ -30,7 +30,7 @@ Rancangan lengkap dan diagram tersedia pada [design/rancangan_proses_bisnis_dan_
 
 ---
 
-## Struktur Repositori (Sesuai Modul 15)
+## Struktur Repositori
 
 ```text
 Kelompok-4-Basis-Data/
