@@ -1,7 +1,7 @@
 # Praktikum Basis Data
 ## Proyek Perancangan Basis Data: Sistem Informasi SehatKu
 
-**Mata Kuliah:** Praktik Basis Data (`RPL24108`) — Pertemuan 15  
+**Mata Kuliah:** Praktik Basis Data (`RPL24108`)
 **Kelompok:** SDG 3 Kelompok 4 (Kelas TRPL 1B)  
 **Anggota:**
 1. Alexsandria Cahaya Adzani (`264311034`)
