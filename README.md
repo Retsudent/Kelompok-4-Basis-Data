@@ -106,10 +106,3 @@ Kelompok-4-Basis-Data/
   ```
 
 ---
-
-## Alur Singkat Presentasi & Unjuk Kerja (40 Menit)
-
-1. **Proses Bisnis & Rancangan (8 menit):** Paparkan 6 proses bisnis Sistem SehatKu, diagram arsitektur (`design/arsitektur_proses_bisnis_polyglot.png`), dan ERD (`design/erd_sistem_sehatku.png`).
-2. **Database MySQL (`sistem_sehatku`) (10 menit):** Tunjukkan 8 tabel, relasi *Foreign Key*, indeks komposit, dan data uji di phpMyAdmin.
-3. **Unjuk Kerja Langsung CRUD DynamoDB Local (17 menit):** Jalankan `test_connection.py`, `migrate_key_value.py`, dan demonstrasikan langsung `SELECT`, `INSERT`, `UPDATE`, serta `DELETE` melalui `crud_key_value_pengujian.py` / `crud_unjuk_kerja_otomatis.py`.
-4. **Tanya Jawab & Evaluasi (5 menit):** Jelaskan pembagian beban kerja MySQL vs DynamoDB Local dan kesiapan menuju Gelar Proyek (Pertemuan 16).
